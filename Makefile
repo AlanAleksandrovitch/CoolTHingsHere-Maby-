@@ -2,7 +2,7 @@
 FLAGS=-Wall
 all:temp
 main.o: main.c
-	gcc $(FLAGS) -c main.c
+	gcc-Wall -Wextra -c main.c
 convert.o: convert.c
 	gcc -c convert.c
 temp: main.o convert.o
