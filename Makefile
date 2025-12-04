@@ -1,7 +1,8 @@
 .PHONY: test clean
+FLAGS=-Wall
 all:temp
 main.o: main.c
-	gcc -c main.c
+	gcc $(FLAGS) -c main.c
 convert.o: convert.c
 	gcc -c convert.c
 temp: main.o convert.o
